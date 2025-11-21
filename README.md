@@ -59,13 +59,3 @@ Algorithm Visualizer is an interactive web application designed to help users un
 - Improved UI: Enhancing the visual and interactive aspects of the application.
 - User Contributions: Allowing users to submit and share their own algorithms.
 
-## 🤝 Contributing
-
-Contributions are welcome! Please fork the repository and create a pull request for any enhancements or bug fixes.
-
-## 📝 License
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-
-**Developed by [NikKnez](https://github.com/NikKnez)**
-
